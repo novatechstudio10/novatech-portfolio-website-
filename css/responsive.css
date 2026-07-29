@@ -1,0 +1,3106 @@
+/*=========================================
+            LAPTOPS
+=========================================*/
+
+@media (max-width:992px){
+
+    .navbar{
+
+        height:82px;
+
+    }
+
+    .menu-toggle{
+
+        display:block;
+
+        z-index:1002;
+
+    }
+
+    .nav-btn{
+
+        display:none;
+
+    }
+
+    .nav-menu{
+
+        position:fixed;
+
+        top:0;
+
+        right:-100%;
+
+        width:330px;
+
+        max-width:100%;
+
+        height:100vh;
+
+        background:rgba(8,8,8,.95);
+
+        backdrop-filter:blur(25px);
+
+        -webkit-backdrop-filter:blur(25px);
+
+        border-left:1px solid rgba(255,255,255,.08);
+
+        flex-direction:column;
+
+        justify-content:center;
+
+        align-items:center;
+
+        gap:35px;
+
+        transition:.45s ease;
+
+        z-index:1001;
+
+    }
+
+    .nav-menu.show{
+
+        right:0;
+
+    }
+
+    .nav-link{
+
+        font-size:1.15rem;
+
+    }
+
+    .mobile-btn{
+
+        display:block;
+
+        margin-top:20px;
+
+    }
+
+}
+
+
+/*=========================================
+            DESKTOP ONLY
+=========================================*/
+
+@media (min-width:993px){
+
+    .mobile-btn{
+
+        display:none;
+
+    }
+
+}
+
+
+/*=========================================
+            TABLETS
+=========================================*/
+
+@media (max-width:768px){
+
+    .logo img{
+
+        width:52px;
+        height:52px;
+
+    }
+
+    .logo-content h2{
+
+        font-size:1.2rem;
+
+    }
+
+    .logo-content span{
+
+        font-size:.68rem;
+
+    }
+
+}
+
+
+/*=========================================
+            LARGE MOBILES
+=========================================*/
+
+@media (max-width:576px){
+
+    .nav-menu{
+
+        width:100%;
+
+    }
+
+}
+
+
+/*=========================================
+            SMALL MOBILES
+=========================================*/
+
+@media (max-width:430px){
+
+    .navbar{
+
+        height:76px;
+
+    }
+
+    .logo{
+
+        gap:10px;
+
+    }
+
+    .logo img{
+
+        width:46px;
+
+        height:46px;
+
+    }
+
+    .logo-content h2{
+
+        font-size:1rem;
+
+    }
+
+    .logo-content span{
+
+        display:none;
+
+    }
+
+}
+
+
+/*=========================================
+            EXTRA SMALL DEVICES
+=========================================*/
+
+@media (max-width:292px){
+
+    .container{
+
+        width:94%;
+
+    }
+
+    .logo img{
+
+        width:42px;
+
+        height:42px;
+
+    }
+
+    .logo-content h2{
+
+        font-size:.9rem;
+
+    }
+
+}
+/*=========================================
+            HERO
+=========================================*/
+
+@media (max-width:992px){
+
+    .hero{
+
+        padding-top:120px;
+
+    }
+
+    .hero-container{
+
+        grid-template-columns:1fr;
+
+        gap:70px;
+
+        text-align:center;
+
+    }
+
+    .hero-content{
+
+        order:1;
+
+    }
+
+    .hero-image{
+
+        order:2;
+
+    }
+
+    .hero-buttons{
+
+        justify-content:center;
+
+        flex-wrap:wrap;
+
+    }
+
+    .hero-text{
+
+        margin-inline:auto;
+
+    }
+
+    .card-one{
+
+        left:0;
+
+    }
+
+    .card-two{
+
+        right:0;
+
+    }
+
+    .stats-box{
+
+        grid-template-columns:repeat(2,1fr);
+
+    }
+
+}
+
+@media (max-width:576px){
+
+    .hero-title{
+
+        font-size:2.8rem;
+
+    }
+
+    .hero-buttons{
+
+        flex-direction:column;
+
+        width:100%;
+
+    }
+
+    .primary-btn,
+    .secondary-btn{
+
+        width:100%;
+
+        justify-content:center;
+
+    }
+
+    .floating-card{
+
+        display:none;
+
+    }
+
+    .stats-box{
+
+        grid-template-columns:1fr;
+
+        gap:20px;
+
+    }
+
+}
+
+@media (max-width:430px){
+
+    .hero{
+
+        min-height:auto;
+
+    }
+
+    .hero-title{
+
+        font-size:2.3rem;
+
+    }
+
+    .hero-text{
+
+        font-size:.95rem;
+
+    }
+
+}
+
+@media (max-width:292px){
+
+    .hero-title{
+
+        font-size:1.9rem;
+
+    }
+
+    .hero-badge{
+
+        padding:10px 16px;
+
+    }
+
+}
+/*=========================================
+        OUR EXPERTISE
+=========================================*/
+
+@media (max-width:1200px){
+
+    .expertise-grid{
+
+        gap:25px;
+
+    }
+
+    .expertise-card{
+
+        padding:30px;
+
+    }
+
+}
+
+
+/*=========================================
+            LAPTOP
+=========================================*/
+
+@media (max-width:992px){
+
+    .expertise-grid{
+
+        grid-template-columns:repeat(2,1fr);
+
+    }
+
+    .section-heading{
+
+        margin-bottom:60px;
+
+    }
+
+    .expertise-card{
+
+        padding:28px;
+
+    }
+
+    .expertise-icon{
+
+        width:68px;
+
+        height:68px;
+
+        font-size:1.8rem;
+
+    }
+
+}
+
+
+/*=========================================
+            TABLET
+=========================================*/
+
+@media (max-width:768px){
+
+    .expertise{
+
+        padding:90px 0;
+
+    }
+
+    .expertise-grid{
+
+        gap:22px;
+
+    }
+
+    .section-title{
+
+        font-size:2.5rem;
+
+    }
+
+    .section-description{
+
+        font-size:.95rem;
+
+        line-height:1.8;
+
+    }
+
+    .expertise-card h3{
+
+        font-size:1.3rem;
+
+    }
+
+    .expertise-card p{
+
+        font-size:.95rem;
+
+    }
+
+}
+
+
+/*=========================================
+            MOBILE
+=========================================*/
+
+@media (max-width:576px){
+
+    .expertise-grid{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .section-heading{
+
+        margin-bottom:45px;
+
+    }
+
+    .section-title{
+
+        font-size:2.2rem;
+
+    }
+
+    .section-description{
+
+        font-size:.92rem;
+
+    }
+
+    .expertise-card{
+
+        padding:25px;
+
+    }
+
+    .expertise-icon{
+
+        width:62px;
+
+        height:62px;
+
+        font-size:1.7rem;
+
+        margin-bottom:22px;
+
+    }
+
+    .expertise-list{
+
+        gap:10px;
+
+    }
+
+    .expertise-list li{
+
+        padding:8px 14px;
+
+        font-size:.82rem;
+
+    }
+
+}
+
+
+/*=========================================
+        SMALL MOBILE
+=========================================*/
+
+@media (max-width:430px){
+
+    .expertise{
+
+        padding:80px 0;
+
+    }
+
+    .section-title{
+
+        font-size:1.9rem;
+
+    }
+
+    .section-subtitle{
+
+        font-size:.8rem;
+
+        padding:8px 18px;
+
+    }
+
+    .expertise-card{
+
+        border-radius:20px;
+
+        padding:22px;
+
+    }
+
+    .expertise-card h3{
+
+        font-size:1.2rem;
+
+    }
+
+    .expertise-card p{
+
+        font-size:.9rem;
+
+        margin-bottom:22px;
+
+    }
+
+}
+
+
+/*=========================================
+            292PX
+=========================================*/
+
+@media (max-width:292px){
+
+    .section-title{
+
+        font-size:1.6rem;
+
+    }
+
+    .section-description{
+
+        font-size:.82rem;
+
+    }
+
+    .expertise-card{
+
+        padding:18px;
+
+    }
+
+    .expertise-icon{
+
+        width:55px;
+
+        height:55px;
+
+        font-size:1.4rem;
+
+    }
+
+    .expertise-card h3{
+
+        font-size:1rem;
+
+    }
+
+    .expertise-card p{
+
+        font-size:.8rem;
+
+    }
+
+    .expertise-list{
+
+        gap:8px;
+
+    }
+
+    .expertise-list li{
+
+        width:100%;
+
+        text-align:center;
+
+        font-size:.75rem;
+
+        padding:8px;
+
+    }
+
+}
+/*=========================================
+            ABOUT
+=========================================*/
+
+@media (max-width:1200px){
+
+    .about-container{
+
+        gap:60px;
+
+    }
+
+    .about-achievements{
+
+        gap:25px;
+
+    }
+
+}
+
+
+/*=========================================
+            LAPTOP
+=========================================*/
+
+@media (max-width:992px){
+
+    .about-container{
+
+        grid-template-columns:1fr;
+
+        gap:70px;
+
+    }
+
+    .about-image{
+
+        max-width:650px;
+
+        margin:auto;
+
+    }
+
+    .about-content{
+
+        text-align:center;
+
+    }
+
+    .about-features{
+
+        justify-content:center;
+
+    }
+
+    .about-achievements{
+
+        grid-template-columns:repeat(2,1fr);
+
+        gap:25px;
+
+        margin-top:80px;
+
+    }
+
+    .about-floating-card{
+
+        right:20px;
+
+    }
+
+}
+
+
+/*=========================================
+            TABLET
+=========================================*/
+
+@media (max-width:768px){
+
+    .about{
+
+        padding:90px 0;
+
+    }
+
+    .about-container{
+
+        gap:60px;
+
+    }
+
+    .about-content h3{
+
+        font-size:2.3rem;
+
+    }
+
+    .about-features{
+
+        grid-template-columns:1fr;
+
+        gap:15px;
+
+    }
+
+    .about-feature{
+
+        justify-content:flex-start;
+
+    }
+
+    .achievement-card{
+
+        padding:28px 24px;
+
+    }
+
+    .achievement-card i{
+
+        width:70px;
+
+        height:70px;
+
+        font-size:1.8rem;
+
+    }
+
+}
+
+
+/*=========================================
+            MOBILE
+=========================================*/
+
+@media (max-width:576px){
+
+    .about{
+
+        padding:80px 0;
+
+    }
+
+    .about-content h3{
+
+        font-size:2rem;
+
+    }
+
+    .about-content p{
+
+        font-size:.95rem;
+
+    }
+
+    .about-floating-card{
+
+        position:relative;
+
+        bottom:auto;
+
+        right:auto;
+
+        margin-top:20px;
+
+        width:100%;
+
+    }
+
+    .about-achievements{
+
+        grid-template-columns:1fr;
+
+        margin-top:60px;
+
+    }
+
+    .achievement-card{
+
+        padding:30px 22px;
+
+    }
+
+}
+
+
+/*=========================================
+            SMALL MOBILE
+=========================================*/
+
+@media (max-width:430px){
+
+    .about-content h3{
+
+        font-size:1.7rem;
+
+    }
+
+    .about-content p{
+
+        font-size:.9rem;
+
+    }
+
+    .about-image img{
+
+        border-radius:20px;
+
+    }
+
+    .about-feature{
+
+        padding:14px;
+
+    }
+
+    .about-feature span{
+
+        font-size:.88rem;
+
+    }
+
+    .achievement-card h3{
+
+        font-size:1.2rem;
+
+    }
+
+    .achievement-card p{
+
+        font-size:.9rem;
+
+    }
+
+}
+
+
+/*=========================================
+            EXTRA SMALL
+=========================================*/
+
+@media (max-width:292px){
+
+    .about{
+
+        padding:70px 0;
+
+    }
+
+    .about-content h3{
+
+        font-size:1.45rem;
+
+        line-height:1.4;
+
+    }
+
+    .about-content p{
+
+        font-size:.82rem;
+
+    }
+
+    .about-floating-card{
+
+        flex-direction:column;
+
+        text-align:center;
+
+        padding:18px;
+
+        display:none;
+
+    }
+
+    .about-floating-card i{
+
+        width:45px;
+
+        height:45px;
+
+        font-size:1.1rem;
+
+    }
+
+    .about-feature{
+
+        flex-direction:column;
+
+        text-align:center;
+
+        gap:10px;
+
+    }
+
+    .about-feature span{
+
+        font-size:.8rem;
+
+    }
+
+    .achievement-card{
+
+        padding:20px 15px;
+
+    }
+
+    .achievement-card i{
+
+        width:55px;
+
+        height:55px;
+
+        font-size:1.3rem;
+
+        margin-bottom:18px;
+
+    }
+
+    .achievement-card h3{
+
+        font-size:1rem;
+
+    }
+
+    .achievement-card p{
+
+        font-size:.8rem;
+
+    }
+    .whatsapp-btn img{
+        width: 59px;
+        height: 51px;
+    }
+    .whatsapp-btn{
+        right: 6px;
+        bottom: 11px;
+    }
+
+
+}
+/*=========================================
+            SERVICES
+=========================================*/
+
+@media (max-width:1200px){
+
+    .featured-service{
+
+        gap:50px;
+
+        padding:50px;
+
+    }
+
+    .services-grid{
+
+        gap:25px;
+
+    }
+
+}
+
+
+/*=========================================
+            LAPTOP
+=========================================*/
+
+@media (max-width:992px){
+
+    .featured-service{
+
+        grid-template-columns:1fr;
+
+        text-align:center;
+
+        gap:40px;
+
+    }
+
+    .featured-content{
+
+        order:2;
+
+    }
+
+    .featured-image{
+
+        order:1;
+
+    }
+
+    .featured-image img{
+
+        max-width:550px;
+
+        margin:auto;
+
+    }
+
+    .featured-features{
+
+        justify-content:center;
+
+    }
+
+    .services-grid{
+
+        grid-template-columns:repeat(2,1fr);
+
+    }
+
+}
+
+
+/*=========================================
+            TABLET
+=========================================*/
+
+@media (max-width:768px){
+
+    .featured-service{
+
+        padding:40px;
+
+        border-radius:26px;
+
+    }
+
+    .featured-content h3{
+
+        font-size:2.3rem;
+
+    }
+
+    .featured-content p{
+
+        font-size:.95rem;
+
+    }
+
+    .featured-features{
+
+        grid-template-columns:1fr;
+
+        gap:15px;
+
+    }
+
+    .featured-features span{
+
+        justify-content:flex-start;
+
+    }
+
+    .services-grid{
+
+        grid-template-columns:1fr;
+
+        gap:22px;
+
+    }
+
+    .service-card{
+
+        padding:30px;
+
+    }
+
+}
+
+
+/*=========================================
+            MOBILE
+=========================================*/
+
+@media (max-width:576px){
+
+    .featured-service{
+
+        padding:30px 24px;
+
+        gap:30px;
+
+    }
+
+    .featured-content h3{
+
+        font-size:2rem;
+
+    }
+
+    .featured-content p{
+
+        font-size:.92rem;
+
+    }
+
+    .featured-badge{
+
+        font-size:.8rem;
+
+        padding:8px 18px;
+
+    }
+
+    .featured-image img{
+
+        border-radius:18px;
+
+    }
+
+    .service-card{
+
+        padding:25px;
+
+    }
+
+    .service-icon{
+
+        width:65px;
+
+        height:65px;
+
+        font-size:1.8rem;
+
+    }
+
+    .service-card h3{
+
+        font-size:1.3rem;
+
+    }
+
+    .service-card p{
+
+        font-size:.9rem;
+
+    }
+
+}
+
+
+/*=========================================
+        SMALL MOBILE
+=========================================*/
+
+@media (max-width:430px){
+
+    .featured-service{
+
+        padding:24px 20px;
+
+    }
+
+    .featured-content h3{
+
+        font-size:1.7rem;
+
+    }
+
+    .featured-content p{
+
+        font-size:.88rem;
+
+        line-height:1.8;
+
+    }
+
+    .featured-features span{
+
+        font-size:.85rem;
+
+        padding:12px 15px;
+
+    }
+
+    .featured-features i{
+
+        width:30px;
+
+        height:30px;
+
+        font-size:.8rem;
+
+    }
+
+    .service-card{
+
+        padding:22px;
+
+    }
+
+    .service-icon{
+
+        width:60px;
+
+        height:60px;
+
+        font-size:1.6rem;
+
+        margin-bottom:22px;
+
+    }
+
+    .service-card h3{
+
+        font-size:1.15rem;
+
+    }
+
+    .service-card p{
+
+        font-size:.85rem;
+
+    }
+
+}
+
+
+/*=========================================
+            292PX
+=========================================*/
+
+@media (max-width:292px){
+
+    .featured-service{
+
+        padding:18px;
+
+    }
+
+    .featured-badge{
+
+        font-size:.7rem;
+
+        padding:7px 14px;
+
+    }
+
+    .featured-content h3{
+
+        font-size:1.35rem;
+
+        line-height:1.4;
+
+    }
+
+    .featured-content p{
+
+        font-size:.8rem;
+
+    }
+
+    .featured-features{
+
+        gap:10px;
+
+    }
+
+    .featured-features span{
+
+        padding:10px;
+
+        font-size:.75rem;
+
+    }
+
+    .featured-features i{
+
+        width:25px;
+
+        height:25px;
+
+        font-size:.7rem;
+
+    }
+
+    .service-card{
+
+        padding:18px;
+
+    }
+
+    .service-icon{
+
+        width:50px;
+
+        height:50px;
+
+        font-size:1.3rem;
+
+        border-radius:14px;
+
+    }
+
+    .service-card h3{
+
+        font-size:1rem;
+
+    }
+
+    .service-card p{
+
+        font-size:.78rem;
+
+    }
+
+    .service-card a{
+
+        font-size:.85rem;
+
+    }
+
+}
+/*=========================================
+        PROCESS RESPONSIVE
+=========================================*/
+
+
+/*========== 1200px ==========*/
+
+@media(max-width:1200px){
+
+    .process-grid{
+
+        grid-template-columns:repeat(3,1fr);
+
+        gap:70px 25px;
+
+    }
+
+
+    .process-grid::before,
+    .process-grid::after{
+
+        display:none;
+
+    }
+
+
+    .process-card{
+
+        min-height:390px;
+
+    }
+
+}
+
+
+
+
+/*========== 992px ==========*/
+
+@media(max-width:992px){
+
+    .process-grid{
+
+        grid-template-columns:repeat(2,1fr);
+
+        gap:80px 25px;
+
+    }
+
+
+    .process-card{
+
+        padding:85px 25px 35px;
+
+    }
+
+
+    .process-card h3{
+
+        font-size:1.25rem;
+
+    }
+
+
+    .process-card p{
+
+        font-size:.95rem;
+
+    }
+
+
+    .process-cta{
+
+        margin-top:70px;
+
+        padding:45px 25px;
+
+    }
+
+
+    .process-cta h3{
+
+        font-size:1.7rem;
+
+    }
+
+}
+
+
+
+
+
+/*========== 768px ==========*/
+
+@media(max-width:768px){
+
+
+    .process-grid{
+
+        grid-template-columns:1fr;
+
+        gap:75px;
+
+        max-width:450px;
+
+        margin-left:auto;
+
+        margin-right:auto;
+
+    }
+
+
+
+    .process-card{
+
+        min-height:auto;
+
+        padding:85px 30px 35px;
+
+    }
+
+
+
+    .process-icon{
+
+        width:65px;
+
+        height:65px;
+
+        font-size:1.6rem;
+
+    }
+
+
+
+    .process-number{
+
+        top:15px;
+
+        right:18px;
+
+    }
+
+
+
+    .process-cta{
+
+        border-radius:22px;
+
+    }
+
+
+    .process-cta h3{
+
+        font-size:1.5rem;
+
+    }
+
+
+}
+
+
+
+
+
+/*========== 480px ==========*/
+
+@media(max-width:480px){
+
+
+    .process-grid{
+
+        gap:65px;
+
+    }
+
+
+
+    .process-card{
+
+        padding:80px 22px 30px;
+
+        border-radius:20px;
+
+    }
+
+
+
+    .process-card h3{
+
+        font-size:1.15rem;
+
+        margin-bottom:14px;
+
+    }
+
+
+
+    .process-card p{
+
+        font-size:.9rem;
+
+        line-height:1.7;
+
+    }
+
+
+
+    .process-icon{
+
+        width:60px;
+
+        height:60px;
+
+        font-size:1.4rem;
+
+        top:-30px;
+
+    }
+
+
+
+    .process-number{
+
+        font-size:.75rem;
+
+        padding:5px 10px;
+
+    }
+
+
+
+    .process-cta{
+
+        padding:35px 20px;
+
+    }
+
+
+
+    .process-cta h3{
+
+        font-size:1.35rem;
+
+    }
+
+
+
+    .process-cta p{
+
+        font-size:.9rem;
+
+    }
+
+}
+
+
+
+
+
+/*========== 292px Small Devices ==========*/
+
+@media(max-width:320px){
+
+
+    .process-card{
+
+        padding-left:18px;
+
+        padding-right:18px;
+
+    }
+
+
+
+    .process-card h3{
+
+        font-size:1.05rem;
+
+    }
+
+
+
+    .process-card p{
+
+        font-size:.82rem;
+
+    }
+
+
+
+    .process-icon{
+
+        width:55px;
+
+        height:55px;
+
+    }
+
+
+
+    .process-number{
+
+        font-size:.65rem;
+
+    }
+
+
+
+    .process-cta h3{
+
+        font-size:1.15rem;
+
+    }
+
+}
+/*=========================================
+        PORTFOLIO RESPONSIVE
+=========================================*/
+
+
+/*========== 1200px ==========*/
+
+@media(max-width:1200px){
+
+
+    .portfolio-grid{
+
+        grid-template-columns:repeat(2,1fr);
+
+        gap:30px;
+
+    }
+
+
+    .portfolio-image{
+
+        height:260px;
+
+    }
+
+
+}
+
+
+
+
+
+
+/*========== 992px ==========*/
+
+@media(max-width:992px){
+
+
+    .portfolio-grid{
+
+        grid-template-columns:repeat(2,1fr);
+
+        margin-top:60px;
+
+    }
+
+
+    .portfolio-content{
+
+        padding:25px;
+
+    }
+
+
+    .portfolio-content h3{
+
+        font-size:1.3rem;
+
+    }
+
+
+    .portfolio-content p{
+
+        font-size:.9rem;
+
+    }
+
+
+}
+
+
+
+
+
+
+
+/*========== 768px ==========*/
+
+@media(max-width:768px){
+
+
+    .portfolio-grid{
+
+        grid-template-columns:1fr;
+
+        max-width:520px;
+
+        margin-left:auto;
+
+        margin-right:auto;
+
+        gap:35px;
+
+    }
+
+
+    .portfolio-image{
+
+        height:300px;
+
+    }
+
+
+    .portfolio-card{
+
+        border-radius:22px;
+
+    }
+
+
+    .portfolio-content{
+
+        padding:28px;
+
+    }
+
+
+    .portfolio-bottom{
+
+        margin-top:55px;
+
+    }
+
+
+}
+
+
+
+
+
+
+
+/*========== 480px ==========*/
+
+@media(max-width:480px){
+
+
+    .portfolio-grid{
+
+        gap:25px;
+
+    }
+
+
+    .portfolio-image{
+
+        height:230px;
+
+    }
+
+
+    .portfolio-content{
+
+        padding:22px;
+
+    }
+
+
+    .portfolio-category{
+
+        font-size:.7rem;
+
+        padding:6px 12px;
+
+    }
+
+
+    .portfolio-content h3{
+
+        font-size:1.15rem;
+
+        margin-bottom:12px;
+
+    }
+
+
+    .portfolio-content p{
+
+        font-size:.85rem;
+
+        line-height:1.7;
+
+    }
+
+
+    .portfolio-link{
+
+        width:52px;
+
+        height:52px;
+
+        font-size:1.2rem;
+
+    }
+
+
+}
+
+
+
+
+
+
+
+/*========== 320px - 292px ==========*/
+
+@media(max-width:320px){
+
+
+    .portfolio-image{
+
+        height:190px;
+
+    }
+
+
+    .portfolio-content{
+
+        padding:18px;
+
+    }
+
+
+    .portfolio-content h3{
+
+        font-size:1.05rem;
+
+    }
+
+
+    .portfolio-content p{
+
+        font-size:.8rem;
+
+    }
+
+
+    .portfolio-category{
+
+        letter-spacing:.5px;
+
+    }
+
+
+    .portfolio-link{
+
+        width:48px;
+
+        height:48px;
+
+    }
+
+
+}
+/*=========================================
+        TESTIMONIALS RESPONSIVE
+=========================================*/
+
+
+/*========== 1200px ==========*/
+
+@media(max-width:1200px){
+
+
+    .testimonial-card{
+
+        flex:0 0 calc(50% - 15px);
+
+    }
+
+
+}
+
+
+
+
+
+/*========== 992px ==========*/
+
+@media(max-width:992px){
+
+
+    .testimonial-wrapper{
+
+        margin-top:60px;
+
+    }
+
+
+    .testimonial-card{
+
+        padding:30px;
+
+    }
+
+
+    .client-avatar{
+
+        width:60px;
+
+        height:60px;
+
+        font-size:1.3rem;
+
+    }
+
+
+}
+
+
+
+
+
+/*========== 768px ==========*/
+
+@media(max-width:768px){
+
+
+    .testimonial-track{
+
+        gap:25px;
+
+    }
+
+
+    .testimonial-card{
+
+        flex:0 0 100%;
+
+        border-radius:22px;
+
+        padding:28px;
+
+    }
+
+
+    .testimonial-top{
+
+        gap:15px;
+
+    }
+
+
+    .testimonial-card p{
+
+        font-size:.9rem;
+
+    }
+
+
+    .testimonial-controls{
+
+        margin-top:35px;
+
+    }
+
+
+}
+
+
+
+
+
+/*========== 480px ==========*/
+
+@media(max-width:480px){
+
+
+    .testimonial-wrapper{
+
+        margin-top:45px;
+
+    }
+
+
+    .testimonial-card{
+
+        padding:22px;
+
+    }
+
+
+    .client-avatar{
+
+        width:55px;
+
+        height:55px;
+
+        font-size:1.2rem;
+
+    }
+
+
+    .testimonial-top h3{
+
+        font-size:1rem;
+
+    }
+
+
+    .testimonial-top span{
+
+        font-size:.78rem;
+
+    }
+
+
+    .testimonial-stars{
+
+        font-size:.95rem;
+
+        letter-spacing:3px;
+
+    }
+
+
+    .testimonial-card p{
+
+        line-height:1.7;
+
+    }
+
+
+    .testimonial-controls button{
+
+        width:48px;
+
+        height:48px;
+
+        font-size:1.1rem;
+
+    }
+
+
+}
+
+
+
+
+
+/*========== 320px - 292px ==========*/
+
+@media(max-width:320px){
+
+
+    .testimonial-card{
+
+        padding:18px;
+
+    }
+
+
+    .testimonial-top{
+
+        flex-direction:column;
+
+        align-items:flex-start;
+
+    }
+
+
+    .testimonial-card p{
+
+        font-size:.82rem;
+
+    }
+
+
+    .testimonial-stars{
+
+        letter-spacing:2px;
+
+        font-size:.85rem;
+
+    }
+
+
+    .testimonial-controls{
+
+        gap:12px;
+
+    }
+
+
+    .testimonial-controls button{
+
+        width:44px;
+
+        height:44px;
+
+    }
+
+
+}
+/*=========================================
+        CONTACT RESPONSIVE
+=========================================*/
+
+
+/*========== 1200px ==========*/
+
+@media(max-width:1200px){
+
+
+    .contact-wrapper{
+
+        gap:40px;
+
+    }
+
+
+    .contact-info,
+    .contact-form{
+
+        padding:35px;
+
+    }
+
+
+}
+
+
+
+
+
+
+
+/*========== 992px ==========*/
+
+@media(max-width:992px){
+
+
+    .contact-wrapper{
+
+        grid-template-columns:1fr;
+
+        max-width:700px;
+
+        margin-left:auto;
+
+        margin-right:auto;
+
+        gap:35px;
+
+    }
+
+
+    .contact-info h3{
+
+        font-size:1.7rem;
+
+    }
+
+
+    .contact-info > p{
+
+        margin-bottom:30px;
+
+    }
+
+
+    .contact-details{
+
+        gap:20px;
+
+    }
+
+
+}
+
+
+
+
+
+
+
+/*========== 768px ==========*/
+
+@media(max-width:768px){
+
+
+    .contact-wrapper{
+
+        margin-top:60px;
+
+    }
+
+
+    .contact-info,
+    .contact-form{
+
+        padding:30px;
+
+        border-radius:24px;
+
+    }
+
+
+    .contact-item{
+
+        gap:15px;
+
+    }
+
+
+    .contact-icon{
+
+        width:50px;
+
+        height:50px;
+
+        font-size:1.1rem;
+
+    }
+
+
+    .form-group input,
+    .form-group textarea{
+
+        padding:16px;
+
+    }
+
+
+}
+
+
+
+
+
+
+
+/*========== 480px ==========*/
+
+@media(max-width:480px){
+
+
+    .contact-wrapper{
+
+        gap:25px;
+
+    }
+
+
+    .contact-info,
+    .contact-form{
+
+        padding:22px;
+
+        border-radius:20px;
+
+    }
+
+
+    .contact-info h3{
+
+        font-size:1.4rem;
+
+    }
+
+
+    .contact-info > p{
+
+        font-size:.9rem;
+
+        line-height:1.7;
+
+    }
+
+
+    .contact-item{
+
+        align-items:flex-start;
+
+    }
+
+
+    .contact-item h4{
+
+        font-size:.9rem;
+
+    }
+
+
+    .contact-item span{
+
+        font-size:.75rem;
+
+    }
+
+
+    .contact-icon{
+
+        width:45px;
+
+        height:45px;
+
+        flex-shrink:0;
+
+    }
+
+
+    .form-group{
+
+        margin-bottom:16px;
+
+    }
+
+
+    .form-group input,
+    .form-group textarea{
+
+        font-size:.85rem;
+
+        border-radius:12px;
+
+    }
+
+
+    .contact-form .primary-btn{
+
+        width:100%;
+
+        justify-content:center;
+
+    }
+
+
+}
+
+
+
+
+
+
+
+/*========== 320px - 292px ==========*/
+
+@media(max-width:320px){
+
+
+    .contact-info,
+    .contact-form{
+
+        padding:18px;
+
+    }
+
+
+    .contact-item{
+
+        flex-direction:column;
+
+        gap:10px;
+
+    }
+
+
+    .contact-info h3{
+
+        font-size:1.25rem;
+
+    }
+
+
+    .form-group input,
+    .form-group textarea{
+
+        padding:14px;
+
+    }
+
+
+    .contact-form .primary-btn{
+
+        font-size:.85rem;
+
+        padding:14px;
+
+    }
+
+
+}
+/*=========================================
+            CTA RESPONSIVE
+=========================================*/
+
+
+/*=========================================
+            LARGE DEVICES
+=========================================*/
+
+@media(max-width:1200px){
+
+
+    .cta-wrapper{
+
+        padding:55px;
+
+        gap:40px;
+
+    }
+
+
+
+    .cta-content h2{
+
+        font-size:55px;
+
+    }
+
+
+
+    .cta-card{
+
+        width:330px;
+
+        padding:35px;
+
+    }
+
+
+
+}
+
+
+
+
+
+
+/*=========================================
+            TABLETS
+=========================================*/
+
+@media(max-width:992px){
+
+
+    .cta{
+
+        padding:90px 0;
+
+    }
+
+
+
+    .cta-wrapper{
+
+        flex-direction:column;
+
+        text-align:center;
+
+        padding:50px 35px;
+
+    }
+
+
+
+    .cta-content{
+
+        max-width:700px;
+
+    }
+
+
+
+    .cta-content p{
+
+        margin-left:auto;
+
+        margin-right:auto;
+
+    }
+
+
+
+    .cta-buttons{
+
+        justify-content:center;
+
+    }
+
+
+
+    .cta-card{
+
+        width:100%;
+
+        max-width:420px;
+
+    }
+
+
+
+}
+
+
+
+
+
+
+
+/*=========================================
+            MOBILE DEVICES
+=========================================*/
+
+@media(max-width:768px){
+
+
+    .cta{
+
+        padding:70px 0;
+
+    }
+
+
+
+    .cta-wrapper{
+
+        padding:40px 25px;
+
+        border-radius:25px;
+
+    }
+
+
+
+    .cta-content h2{
+
+        font-size:42px;
+
+    }
+
+
+
+    .cta-content p{
+
+        font-size:16px;
+
+    }
+
+
+
+    .cta-buttons{
+
+        flex-direction:column;
+
+        width:100%;
+
+    }
+
+
+
+    .cta-buttons a{
+
+        width:100%;
+
+        text-align:center;
+
+    }
+
+
+
+    .cta-card{
+
+        padding:30px 25px;
+
+    }
+
+
+
+    .cta-card h3{
+
+        font-size:26px;
+
+    }
+
+
+
+}
+
+
+
+
+
+
+
+
+/*=========================================
+            SMALL MOBILE
+=========================================*/
+
+@media(max-width:480px){
+
+
+    .cta-wrapper{
+
+        padding:35px 18px;
+
+    }
+
+
+
+    .cta-content h2{
+
+        font-size:34px;
+
+    }
+
+
+
+    .cta-subtitle{
+
+        font-size:12px;
+
+        letter-spacing:2px;
+
+    }
+
+
+
+    .cta-content p{
+
+        line-height:1.6;
+
+    }
+
+
+
+    .cta-stats{
+
+        gap:10px;
+
+    }
+
+
+
+    .cta-stats strong{
+
+        font-size:22px;
+
+    }
+
+
+
+    .cta-stats span{
+
+        font-size:12px;
+
+    }
+
+
+
+}
+
+
+
+
+
+
+
+/*=========================================
+            EXTRA SMALL DEVICES
+=========================================*/
+
+@media(max-width:320px){
+
+
+    .cta-wrapper{
+
+        padding:30px 15px;
+
+    }
+
+
+
+    .cta-content h2{
+
+        font-size:30px;
+
+    }
+
+
+
+    .cta-buttons .primary-btn,
+    .secondary-btn{
+
+        padding:14px 20px;
+
+        font-size:14px;
+
+    }
+
+
+
+    .cta-card{
+
+        padding:25px 18px;
+
+    }
+
+
+
+    .cta-stats{
+
+        flex-direction:column;
+
+        align-items:center;
+
+    }
+
+
+}
+/*=========================================
+            FOOTER RESPONSIVE
+=========================================*/
+
+
+/*=========================================
+            LARGE DEVICES
+=========================================*/
+
+@media(max-width:1200px){
+
+
+    .footer-wrapper{
+
+        grid-template-columns:
+
+        1.8fr 1fr 1fr;
+
+        gap:40px;
+
+    }
+
+
+
+    .footer-brand{
+
+        grid-column:span 3;
+
+    }
+
+
+
+}
+
+
+
+
+
+
+
+/*=========================================
+            TABLETS
+=========================================*/
+
+@media(max-width:992px){
+
+
+    .footer{
+
+        padding:80px 0 25px;
+
+    }
+
+
+
+    .footer-wrapper{
+
+        grid-template-columns:repeat(2,1fr);
+
+        gap:45px;
+
+    }
+
+
+
+    .footer-brand{
+
+        grid-column:span 2;
+
+    }
+
+
+
+    .footer-brand p{
+
+        max-width:500px;
+
+    }
+
+
+
+}
+
+
+
+
+
+
+
+/*=========================================
+            MOBILE DEVICES
+=========================================*/
+
+@media(max-width:768px){
+
+
+    .footer{
+
+        padding:70px 0 25px;
+
+    }
+
+
+
+    .footer-wrapper{
+
+        grid-template-columns:1fr;
+
+        gap:40px;
+
+        text-align:center;
+
+    }
+
+
+
+    .footer-brand{
+
+        grid-column:auto;
+
+    }
+
+
+
+    .footer-logo{
+
+        font-size:34px;
+
+    }
+
+
+
+    .footer-brand p{
+
+        margin:auto;
+
+    }
+
+
+
+    .footer-social{
+
+        justify-content:center;
+
+    }
+
+
+
+    .footer-links ul{
+
+        align-items:center;
+
+    }
+
+
+
+    .footer-links a:hover{
+
+        padding-left:0;
+
+    }
+
+
+
+    .footer-bottom{
+
+        flex-direction:column;
+
+        gap:12px;
+
+        text-align:center;
+
+    }
+
+
+
+}
+
+
+
+
+
+
+
+/*=========================================
+            SMALL MOBILE
+=========================================*/
+
+@media(max-width:480px){
+
+
+    .footer{
+
+        padding:60px 0 20px;
+
+    }
+
+
+
+    .footer-wrapper{
+
+        gap:35px;
+
+    }
+
+
+
+    .footer-logo{
+
+        font-size:30px;
+
+    }
+
+
+
+    .footer-brand p{
+
+        font-size:15px;
+
+    }
+
+
+
+    .footer-links h3,
+    .footer-contact h3{
+
+        font-size:18px;
+
+    }
+
+
+
+    .footer-social a{
+
+        width:40px;
+
+        height:40px;
+
+        font-size:18px;
+
+    }
+
+
+
+    .footer-bottom p,
+    .footer-bottom span{
+
+        font-size:13px;
+
+    }
+
+
+
+}
+
+
+
+
+
+
+
+/*=========================================
+            EXTRA SMALL DEVICES
+=========================================*/
+
+@media(max-width:320px){
+
+
+    .footer{
+
+        padding:50px 0 20px;
+
+    }
+
+
+
+    .footer-logo{
+
+        font-size:28px;
+
+    }
+
+
+
+    .footer-brand p{
+
+        line-height:1.6;
+
+    }
+
+
+
+    .footer-social{
+
+        gap:10px;
+
+    }
+
+
+
+    .footer-social a{
+
+        width:38px;
+
+        height:38px;
+
+    }
+
+
+
+}
+@media(max-width: 992px){
+
+    body.menu-open .whatsapp-btn{
+
+        display:none;
+
+    }
+
+}
